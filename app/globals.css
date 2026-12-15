@@ -2,3 +2,16 @@
 @tailwind components;
 @tailwind utilities;
 body { background: #0b0e11; color: #eaecef; }
+body::before {
+  content: ''; position: fixed; inset: 0; z-index: -1;
+  background: linear-gradient(rgba(11, 14, 17, 0.8), rgba(11, 14, 17, 0.92)), url('/bg.jpg') center / cover no-repeat;
+}
+.bg-card { background-color: rgba(24, 26, 32, 0.9) !important; backdrop-filter: blur(4px); }
+.bg-card { background: linear-gradient(145deg, rgba(32, 36, 45, 0.92), rgba(17, 19, 25, 0.92)) !important; box-shadow: 0 4px 24px rgba(0, 0, 0, 0.35); }
+.rounded-lg { border-radius: 16px; }
+.border-line { border-color: rgba(255, 255, 255, 0.08); }
+@keyframes rise { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+.space-y-4 > * { animation: rise 0.35s ease both; }
+button { transition: transform 0.12s, background-color 0.2s; }
+button:active { transform: scale(0.97); }
+.title { background: linear-gradient(90deg, #fcd535, #0ecb81); -webkit-background-clip: text; background-clip: text; color: transparent; }
